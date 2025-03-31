@@ -1,0 +1,29 @@
+route:
+  receiver: 'postgres_alerts'
+
+receivers:
+  - name: 'postgres_alerts'
+    webhook_configs:
+      - url: http://my.alerts.dashboard.api
+
+# En este caso estamos enviando las alertas a un webhook, pero podemos enviar a:
+# - Slack
+# - Microsoft Teams
+# - Telegram
+# - Discord
+# - Google Chat
+# - SMTP 
+# - PagerDuty
+# - OpsGenie
+# - VictorOps
+# - HipChat
+# - Webex
+# - Amazon SNS, SQS, EventBridge, Kinesis
+# - Amazon Lambda
+# - ElasticSearch
+# - Splunk
+# - Datadog
+# - Loki
+# - Twilio
+# - Azure Monitor
+# - ...

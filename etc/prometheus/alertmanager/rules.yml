@@ -1,0 +1,14 @@
+# de esta forma estamos agrupando varias alertas
+groups:
+  - name: postgres_alerts
+    rules:
+      - alert: HighConnectionCount
+        expr: pg_stat_database_numbackends > 100
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Conexiones altas en PostgreSQL"
+          description: "El número de conexiones activas ha superado 100."
+
+        
